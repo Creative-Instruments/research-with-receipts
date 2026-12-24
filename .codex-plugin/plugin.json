@@ -1,0 +1,38 @@
+{
+  "name": "research-with-receipts",
+  "version": "0.1.2",
+  "description": "Source-verified public-web research for agency teams, with readable reports and receipts beside every consequential claim.",
+  "author": {
+    "name": "Creative Instruments",
+    "url": "https://github.com/Creative-Instruments"
+  },
+  "homepage": "https://github.com/Creative-Instruments/research-with-receipts",
+  "repository": "https://github.com/Creative-Instruments/research-with-receipts",
+  "keywords": [
+    "research",
+    "citations",
+    "sources",
+    "agencies",
+    "evidence"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Research With Receipts",
+    "shortDescription": "Readable public-web research with verified receipts",
+    "longDescription": "Research questions, comparisons, trends, and reports using opened public sources, explicit evidence limits, and citations placed beside the claims they support.",
+    "developerName": "Creative Instruments",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Creative-Instruments/research-with-receipts",
+    "defaultPrompt": [
+      "Research a market trend and show me the receipts.",
+      "Create a sourced report on this topic.",
+      "Compare these options using verified public evidence."
+    ]
+  },
+  "license": "MIT"
+}
