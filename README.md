@@ -2,6 +2,30 @@
 
 Research With Receipts is a Creative Instruments plugin for readable, source-verified public-web research. It supports quick checks, standard briefs, and deep reports, with citations beside the claims they support.
 
+## Install
+
+### Claude Code
+
+In Claude Code, run:
+
+```text
+/plugin marketplace add Creative-Instruments/research-with-receipts
+/plugin install research-with-receipts@research-with-receipts
+```
+
+### Codex
+
+In a terminal, run:
+
+```bash
+codex plugin marketplace add Creative-Instruments/research-with-receipts
+codex plugin add research-with-receipts@research-with-receipts
+```
+
+### Claude Cowork or manual install
+
+Open [GitHub Releases](https://github.com/Creative-Instruments/research-with-receipts/releases) and download `research-with-receipts.zip`. In Claude Cowork, upload the ZIP through the skill settings. For manual installation in Claude Code or Codex, extract the ZIP and copy the enclosed `research-with-receipts` folder into `~/.claude/skills/` or `~/.agents/skills/`, respectively. Restart or refresh the host to discover the skill.
+
 ## What it does
 
 - Opens and checks every cited page.
@@ -15,14 +39,6 @@ Research With Receipts is a Creative Instruments plugin for readable, source-ver
 ## Included skills
 
 - `research-with-receipts` — adaptive public-web research with claim-adjacent, parenthetical receipts.
-
-## Download and install
-
-Use the packages from [GitHub Releases](https://github.com/Creative-Instruments/research-with-receipts/releases) when available, or run `python3 scripts/package_plugin.py` to build them locally. The build writes `dist/research-with-receipts.zip` and `dist/research-with-receipts-plugin.zip`.
-
-For Claude Cowork, upload `research-with-receipts.zip` through its skill settings. For Claude Code or Codex, extract the skill ZIP and copy the enclosed `research-with-receipts` folder into your skill directory (`~/.claude/skills/` or `~/.agents/skills/`). Restart or refresh the host to discover the skill.
-
-To try the plugin in Claude Code, extract the plugin ZIP and run `claude --plugin-dir /absolute/path/to/extracted-plugin`. The repository also includes Codex plugin metadata; the skill ZIP provides a direct manual-install option for Codex.
 
 Requires an agent host with live web search, page retrieval, filesystem access, and Python 3. Bundled validators use only the Python standard library. The skill needs no API keys of its own; host subscriptions and web-tool access are separate. Browser automation and parallel agents are optional capabilities.
 
@@ -38,6 +54,7 @@ Validate the skill and plugin:
 python3 /path/to/skill-creator/scripts/quick_validate.py skills/research-with-receipts
 claude plugin validate .
 bash tests/run-fixtures.sh
+bash tests/run-source-gate-fixtures.sh
 ```
 
 Test in Claude Code for one session without installing it globally:
@@ -52,6 +69,7 @@ For agent-based testing, give the evaluator the absolute path to `skills/researc
 
 ```text
 research-with-receipts/
+  .claude-plugin/marketplace.json
   .claude-plugin/plugin.json
   .codex-plugin/plugin.json
   skills/research-with-receipts/
