@@ -1,0 +1,22 @@
+{
+  "name": "research-with-receipts",
+  "owner": {
+    "name": "Creative Instruments"
+  },
+  "metadata": {
+    "description": "Source-verified public-web research with citations beside the claims they support."
+  },
+  "plugins": [
+    {
+      "name": "research-with-receipts",
+      "description": "Source-verified public-web research for agency teams, with readable reports and receipts beside every consequential claim.",
+      "version": "0.2.0",
+      "license": "MIT",
+      "source": "./",
+      "strict": true,
+      "skills": [
+        "./skills/research-with-receipts"
+      ]
+    }
+  ]
+}
